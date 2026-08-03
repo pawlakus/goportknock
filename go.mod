@@ -1,3 +1,3 @@
 module goportknock
 
-go 1.25.11
+go 1.12
